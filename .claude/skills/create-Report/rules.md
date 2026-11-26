@@ -11,7 +11,6 @@
 
 # QA 결과보고서 - template
 
-- 원본 sample(참고만) : [sample-qa-report](https://leecheolho9191.atlassian.net/wiki/spaces/~712020b98b9b1c4c2846669d68a328b9ab319f/pages/1376258/sample-qa-report)
 - 작성 방식 : 아래 **[A] 보고서 템플릿**의 형식을 그대로 유지하고 `{}` 부분만 치환한다.
 - 치환 데이터의 출처와 계산 방식은 **[B] 데이터 매칭**을 따른다.
 - 입력 소스 (사용자에게 받는 링크 3개)

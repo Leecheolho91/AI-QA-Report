@@ -53,7 +53,6 @@ Claude Code에서 `/스킬이름`으로 실행합니다. 각 스킬의 세부 �
 ```
 QA-Report/
 ├── .claude/
-│   ├── CLAUDE.md          # 프로젝트 목적과 작업 규칙
 │   ├── .env.example       # Atlassian 인증 정보 템플릿
 │   └── skills/
 │       ├── reverse-planning/
@@ -61,12 +60,13 @@ QA-Report/
 │       ├── create-Jira-issue/
 │       └── create-Report/
 ├── TC/                    # 생성된 테스트 케이스 CSV
+├── CLAUDE.md              # 프로젝트 목적과 작업 규칙
 └── .env                   # Atlassian 인증 정보 (직접 생성)
 ```
 
 ## 작업 규칙
 
-자세한 내용은 `.claude/CLAUDE.md`에 있습니다. 핵심만 정리하면 다음과 같습니다.
+자세한 내용은 `CLAUDE.md`에 있습니다. 핵심만 정리하면 다음과 같습니다.
 
 - 앱을 탐색할 때 계정 데이터(회원정보, 이력서 등)를 수정하지 않고, 입사지원, 소셜 게시글 작성, 팔로우, 교육/이벤트 신청도 하지 않습니다.
 - 조회되지 않은 값은 추측해서 채우지 않고 "데이터 없음"으로 표기하거나 비워둡니다.
